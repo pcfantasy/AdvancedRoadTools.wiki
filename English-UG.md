@@ -1,0 +1,77 @@
+Welcome to the AdvancedRoadTools wiki!
+
+1.Overview
+===
+This Mod can build more complex curve to help build a interchange quickly.
+
+2.UI
+===
+You can find 3 new added button when you build road, that is YRoadtool 1RoundRoadTool 3RoundRoadTool(from left to right)
+
+(1) YRoadTool
+---
+It is used to split one single road to two single roads, or split one dual road to 3 roads(one dual road and 2 single roads)<br>
+
+1. Select a node(tools will automatic determine this road is single or dual, this node must only contain 1 segment)<br>
+
+2. Select leftaddwidth and rightaddwidth, leftaddwidth + rightaddwidth + leftaddwidth  is the totalwidth after the split<br>
+
+3. Select leftroadwidth(if node is single road) or middleroadwidth(if node is duanl road), tools will auto set correct node position for these roads.<br>
+
+4. Connect all the nodes and update these segments with correct road<br>
+
+(2) 3RoundTools
+---
+Use 3 round to build a complex curve.(EG:Turbine interchange and X interchange)<br>
+
+1. Select start node<br>
+
+2. Select a round center and round radius for the middle round.<br>
+
+3. Select end node<br>
+
+4. Tools will conside start node dir and end node dir to get a curve(start node round, middle node round, end node round)<br>
+
+(3) 1RoundTools
+---
+Use 1 round to build a complex curve(EG: Cloverleaf interchange)<br>
+
+1. Select start node<br>
+
+2. Select post start node(2and1 will get a direction)<br>
+
+3. Select end node and modify round radius<br>
+
+4. Tools will conside start node dir and end node dir to get a curve(post start node to end node round)<br>
+
+
+3.Hotkey
+===
+Can be modified in mod`s option<br>
+
++/-
+---
+Add or minus radius(1 and 3 round tools) / Add or minus left addwidth/ Add or minus leftroadwidth(middleroadwidth)<br>
+
+Pageup/Pagedown
+---  
+Add or minus height(1 and 3 round tools) / Add or minus right addwidth/ Add or minus roadlenght<br>
+
+H(key)
+---
+Store current curve for later build(1 and 3 round tools)<br>
+
+J(key)
+---
+build all stored curve.(1 and 3 round tools)<br>
+
+K(key)
+---
+clear all stored curve.(1 and 3 round tools)<br>
+
+4.Other
+===
+
+1.In the same mode, if you select the same start node and end node, you can modify previous stored curve.<br>
+2.In 3 round tools, you can modify height/round center/round radius when you select round center in the screen.<br>
+3.Tools will still detect your real cash amount even when you use unlimited money. If you want to build roads for free, you can click a option in mod`s option.
