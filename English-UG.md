@@ -75,4 +75,4 @@ clear all stored curve.(1 and 3 round tools)<br>
 1.In the same mode, if you select the same start node and end node, you can modify previous stored curve.<br>
 2.In 3 round tools, you can modify height/round center/round radius when you select round center in the screen.<br>
 3.Tools will still detect your real cash amount even when you use unlimited money. If you want to build roads for free, you can click a option in mod`s option.<br>
-4.Force smooth mode, in this mod, height is auto determined from start node to end node(smooth and do not consider terrain)
+4.Force smooth mode, in this mode, height is auto determined from start node to end node(smooth and do not consider terrain)
