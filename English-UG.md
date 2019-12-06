@@ -16,7 +16,7 @@ It is used to split one single road to two single roads, or split one dual road 
 
 2. Select leftaddwidth and rightaddwidth, leftaddwidth + rightaddwidth + leftaddwidth  is the totalwidth after the split<br>
 
-3. Select leftroadwidth(if node is single road) or middleroadwidth(if node is duanl road), tools will auto set correct node position for these roads.<br>
+3. Select leftroadwidth(if node is single road) or middleroadwidth(if node is duanl road), adjust road gaps, tools will auto set correct node position for these roads.<br>
 
 4. Connect all the nodes and update these segments with correct road<br>
 
