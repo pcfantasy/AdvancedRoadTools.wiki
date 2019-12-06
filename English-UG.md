@@ -20,6 +20,9 @@ It is used to split one single road to two single roads, or split one dual road 
 
 4. Connect all the nodes and update these segments with correct road<br>
 
+EG: 32m dual road can split to 16 + 16 + 16m road, so left&right add width is 8  (you can change gap to 1)<br>
+EG: 16m single road can split to 8 + 12m road, so you can set left or right add width to 4m  (you can change gap to 3)<br>
+
 (2) 3RoundTools
 ---
 Use 3 round to build a complex curve.(EG:Turbine interchange and X interchange)<br>
