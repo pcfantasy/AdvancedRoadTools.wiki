@@ -6,7 +6,7 @@ This Mod can build more complex curve to help build a interchange quickly.
 
 2.UI
 ===
-You can find 3 new added button when you build road, that is YRoadtool 1RoundRoadTool 3RoundRoadTool(from left to right)
+You can find 4 new added button when you build road, that is Force Smooth mode. YRoadtool. 1RoundRoadTool .3RoundRoadTool(from left to right)
 
 (1) YRoadTool
 ---
@@ -74,4 +74,5 @@ clear all stored curve.(1 and 3 round tools)<br>
 
 1.In the same mode, if you select the same start node and end node, you can modify previous stored curve.<br>
 2.In 3 round tools, you can modify height/round center/round radius when you select round center in the screen.<br>
-3.Tools will still detect your real cash amount even when you use unlimited money. If you want to build roads for free, you can click a option in mod`s option.
+3.Tools will still detect your real cash amount even when you use unlimited money. If you want to build roads for free, you can click a option in mod`s option.<br>
+4.Force smooth mode, in this mod, height is auto determined from start node to end node(smooth and do not consider terrain)
