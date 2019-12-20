@@ -6,9 +6,9 @@ This Mod can build more complex curve to help build a interchange quickly.
 
 2.UI
 ===
-You can find 4 new added button when you build road, that is Force Smooth mode. YRoadtool. 1RoundRoadTool .3RoundRoadTool(from left to right)
+You can find 4 new added button when you build road, that is Force Smooth mode. Y-junction (fork) tool. Simple Curve Tool .Compound Curve Tool(from left to right)
 
-(1) YRoadTool
+(1) Y-junction (fork) tool
 ---
 It is used to split one single road to two single roads, or split one dual road to 3 roads(one dual road and 2 single roads)<br>
 
@@ -23,9 +23,9 @@ It is used to split one single road to two single roads, or split one dual road 
 EG: 32m dual road can split to 16 + 16 + 16m road, so left&right add width is 8  (you can change gap to 1)<br>
 EG: 16m single road can split to 8 + 12m road, so you can set left or right add width to 4m  (you can change gap to 3)<br>
 
-(2) 3RoundTools
+(2) Compound Curve Tool
 ---
-Use 3 round to build a complex curve.(EG:Turbine interchange and X interchange)<br>
+Use Compound Curve Tool to build a complex curve.(EG:Turbine interchange and X interchange)<br>
 
 1. Select start node<br>
 
@@ -35,9 +35,9 @@ Use 3 round to build a complex curve.(EG:Turbine interchange and X interchange)<
 
 4. Tools will conside start node dir and end node dir to get a curve(start node round, middle node round, end node round)<br>
 
-(3) 1RoundTools
+(3) Simple Curve Tool
 ---
-Use 1 round to build a complex curve(EG: Cloverleaf interchange)<br>
+Use Simple Curve Tool to build a complex curve(EG: Cloverleaf interchange)<br>
 
 1. Select start node<br>
 
@@ -76,6 +76,6 @@ clear all stored curve.(1 and 3 round tools)<br>
 ===
 
 1.In the same mode, if you select the same start node and end node, you can modify previous stored curve.<br>
-2.In 3 round tools, you can modify height/round center/round radius when you select round center in the screen.<br>
+2.In Compound Curve Tool tools, you can modify height/round center/round radius when you select round center in the screen.<br>
 3.Tools will still detect your real cash amount even when you use unlimited money. If you want to build roads for free, you can click a option in mod`s option.<br>
 4.Force smooth mode, in this mode, height is auto determined from start node to end node(smooth and do not consider terrain)
