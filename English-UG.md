@@ -1,5 +1,3 @@
-Welcome to the AdvancedRoadTools wiki!
-
 1.Overview
 ===
 This Mod can build more complex curve to help build a interchange quickly.
