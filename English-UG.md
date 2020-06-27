@@ -27,9 +27,9 @@ Use Compound Curve Tool to build a complex curve.(EG:Turbine interchange and X i
 
 1. Select start node<br>
 
-2. Select a round center and round radius for the middle round.<br>
+2. Select end node<br>
 
-3. Select end node<br>
+3. Select a round center and round radius for the middle round.<br>
 
 4. Tools will conside start node dir and end node dir to get a curve(start node round, middle node round, end node round)<br>
 
